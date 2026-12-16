@@ -11,8 +11,8 @@ dependencies:
   cupertino_icons: ^1.0.6
   flutter:
     sdk: flutter
-  stream_video: ^1.6.0
-  stream_video_flutter: ^1.6.0
+  stream_video: ^1.8.0
+  stream_video_flutter: ^1.8.0
 
 dev_dependencies:
   flutter_lints: ^3.0.0

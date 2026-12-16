@@ -15,6 +15,13 @@ class CallScreen extends StatefulWidget {
 
 class _CallScreenState extends State<CallScreen> {
   @override
+  void dispose() {
+    // Leave the call when the screen closes, including the system back gesture.
+    widget.call.leave();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: StreamCallContainer(
